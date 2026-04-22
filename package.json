@@ -1,0 +1,16 @@
+{
+  "name": "web-scraper-assessment",
+  "version": "1.0.0",
+  "main": "dist/scraper.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/scraper.js"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0",
+    "csv-writer": "^1.6.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
